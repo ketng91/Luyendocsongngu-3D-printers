@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bài đọc song ngữ</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+
+header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  background-color: #ffd6ba;
+  padding: 15px;
+  color: #7a4e3e;
+}
+
+.header-left {
+  position: absolute;
+  left: 15px;
+}
+
+.header-left a {
+  text-decoration: none;
+  color: #7a4e3e;
+  font-size: 18px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.header-left a:hover {
+  color: #ff6b6b;
+}
+
+.header-center {
+  font-size: 26px;
+  text-align: center;
+}
+
+body {
+  font-family: Arial;
+  background-color: #fff8f0;
+  margin: 0;
+  text-align: center;
+}
+
+/* HEADER */
+header {
+  background-color: #ffd6ba;
+  padding: 15px;
+  color: #7a4e3e;
+}
+
+.header-center {
+  font-size: 28px;
+}
+
+/* BUTTON */
+.controls {
+  margin: 20px;
+}
+
+button {
+  padding: 10px 16px;
+  margin: 5px;
+  font-size: 16px;
+  border: none;
+  border-radius: 8px;
+  background-color: #a0e7e5;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #ffb3ba;
+}
+
+/* CONTENT */
+.container {
+  width: 80%;
+  margin: auto;
+  text-align: left;
+  font-size: 22px;
+}
+
+.pair {
+  margin-bottom: 12px;
+  border-radius: 10px;
+  overflow: hidden;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.pair.active {
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+  transform: scale(1.02);
+}
+
+/* EN */
+.en {
+  background: #d8f3dc;
+  padding: 12px;
+}
+
+/* VI */
+.vi {
+  background: #e3fdfd;
+  padding: 12px;
+  font-style: italic;
+  display: none;
+}
+
+/* footer */
+footer {
+  margin-top: 30px;
+  padding: 20px;
+  background: #fff0e1;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="header-left">
+    <a href="https://ketng91.github.io/khoathpt_Luyendocsongngu/#">
+      <i class="fa-solid fa-house"></i> Home
+    </a>
+  </div>
+
+  <div class="header-center">
+    LUYỆN ĐỌC DỊCH - 3D printers
+  </div>
+</header>
+
+<div class="controls">
+  <button onclick="autoPlay()">▶ Auto đọc</button>
+  <button onclick="stopAuto()">⏹ Dừng</button>
+
+<button onclick="toggleAllVI()" id="toggleBtn">Hiện bản dịch</button>
+</div>
+
+<div class="container">
+
+<div class="pair" onclick="toggleVI(this)">
+  <div class="en">3D printers have been widely used in educational settings from K–12 schools to universities as tools that support experiential learning and innovation.</div>
+  <div class="vi">(Máy in 3D đã được sử dụng rộng rãi trong môi trường giáo dục từ trường phổ thông đến đại học như những công cụ hỗ trợ học tập trải nghiệm và đổi mới.)</div>
+</div>
+
+<div class="pair" onclick="toggleVI(this)">
+  <div class="en">They are placed in various locations and environmental settings on campus, such as classrooms, maker centers, laboratories, and offices, alongside other office equipment such as photocopy machines, and are used for teaching, research, design, and prototyping in engineering, architecture, and other fields.</div>
+  <div class="vi">(Chúng được đặt ở nhiều vị trí và môi trường khác nhau trong khuôn viên như lớp học, trung tâm sáng tạo, phòng thí nghiệm và văn phòng, cùng với các thiết bị khác như máy photocopy, và được sử dụng cho giảng dạy, nghiên cứu, thiết kế và chế tạo mẫu trong kỹ thuật, kiến trúc và các lĩnh vực khác.)</div>
+</div>
+
+<div class="pair" onclick="toggleVI(this)">
+  <div class="en">In particular, university maker centers often house diverse types and multiple 3D printers within a single space, where these devices may operate continuously for extended periods.</div>
+  <div class="vi">(Đặc biệt, các trung tâm sáng tạo tại đại học thường chứa nhiều loại và nhiều máy in 3D trong cùng một không gian, nơi các thiết bị này có thể hoạt động liên tục trong thời gian dài.)</div>
+</div>
+
+<div class="pair" onclick="toggleVI(this)">
+  <div class="en">This intensive and frequent use increases the likelihood of prolonged exposure to emissions for students and staff working nearby.</div>
+  <div class="vi">(Việc sử dụng интенсив và thường xuyên này làm tăng khả năng tiếp xúc lâu dài với khí thải đối với sinh viên và nhân viên làm việc gần đó.)</div>
+</div>
+
+<div class="pair" onclick="toggleVI(this)">
+  <div class="en">Chemical Insights Research Institute (CIRI) has conducted a multi-year research initiative on 3D printer emissions and has found that 3D printing produces ultrafine particles (UFPs, smaller than 100 nm) as well as volatile organic compounds (VOCs).</div>
+  <div class="vi">(Viện Nghiên cứu Chemical Insights (CIRI) đã tiến hành nghiên cứu nhiều năm về khí thải từ máy in 3D và phát hiện rằng quá trình in 3D tạo ra các hạt siêu mịn (UFPs, nhỏ hơn 100 nm) cũng như các hợp chất hữu cơ dễ bay hơi (VOCs).)</div>
+</div>
+
+<div class="pair" onclick="toggleVI(this)">
+  <div class="en">Due to their extremely small size, UFPs can remain suspended in the air for long durations and are easily inhaled.</div>
+  <div class="vi">(Do kích thước cực nhỏ, các hạt UFP có thể lơ lửng trong không khí trong thời gian dài và dễ bị hít vào.)</div>
+</div>
+
+<div class="pair" onclick="toggleVI(this)">
+  <div class="en">Once inhaled, these particles may penetrate deep into the lungs and even enter the bloodstream, which has been linked to respiratory and cardiovascular diseases.</div>
+  <div class="vi">(Khi được hít vào, các hạt này có thể xâm nhập sâu vào phổi và thậm chí đi vào máu, có liên quan đến các bệnh về hô hấp và tim mạch.)</div>
+</div>
+
+<div class="pair" onclick="toggleVI(this)">
+  <div class="en">In addition, some VOCs released during 3D printing processes have been associated with both acute and chronic adverse health effects, including eye and throat irritation, respiratory illness, and, in some cases, cancer, depending on exposure duration and concentration levels.</div>
+  <div class="vi">(Ngoài ra, một số VOCs phát ra trong quá trình in 3D có liên quan đến các tác động sức khỏe cấp tính và mãn tính như kích ứng mắt và cổ họng, bệnh hô hấp và trong một số trường hợp là ung thư, tùy thuộc vào thời gian và mức độ tiếp xúc.)</div>
+</div>
+
+<div class="pair" onclick="toggleVI(this)">
+  <div class="en">The use of 3D printers on campuses can therefore contribute to elevated levels of indoor air pollutants, raising particular concerns for vulnerable populations such as individuals with asthma or other pre-existing respiratory conditions.</div>
+  <div class="vi">(Vì vậy, việc sử dụng máy in 3D trong khuôn viên trường có thể làm tăng mức độ ô nhiễm không khí trong nhà, đặc biệt gây lo ngại cho các nhóm dễ bị tổn thương như người mắc hen suyễn hoặc các bệnh hô hấp sẵn có.)</div>
+</div>
+
+<div class="pair" onclick="toggleVI(this)">
+  <div class="en">As a result, the growing prevalence of 3D printers in educational environments has increased attention to indoor air quality management.</div>
+  <div class="vi">(Kết quả là, sự phổ biến ngày càng tăng của máy in 3D trong môi trường giáo dục đã thu hút nhiều sự chú ý hơn đến việc quản lý chất lượng không khí trong nhà.)</div>
+</div>
+
+<div class="pair" onclick="toggleVI(this)">
+  <div class="en">In enclosed or poorly ventilated spaces, continuous printer operation may lead to the accumulation of airborne pollutants, thereby heightening potential health risks.</div>
+  <div class="vi">(Trong không gian kín hoặc thông gió kém, việc vận hành máy liên tục có thể dẫn đến sự tích tụ các chất ô nhiễm trong không khí, từ đó làm tăng nguy cơ sức khỏe.)</div>
+</div>
+
+<div class="pair" onclick="toggleVI(this)">
+  <div class="en">Consequently, systematic monitoring of particle and VOC levels, together with effective ventilation and exposure mitigation strategies, is essential to ensure a safe learning and working environment.</div>
+  <div class="vi">(Do đó, việc giám sát có hệ thống mức độ hạt và VOCs, cùng với thông gió hiệu quả và các biện pháp giảm thiểu phơi nhiễm, là cần thiết để đảm bảo môi trường học tập và làm việc an toàn.)</div>
+</div>
+<footer>© Lớp Anh thầy Kết</footer>
+
+<script>
+let showAll = false;
+
+function toggleAllVI() {
+  const viList = document.querySelectorAll('.vi');
+  const btn = document.getElementById('toggleBtn');
+
+  showAll = !showAll;
+
+  viList.forEach(v => {
+    v.style.display = showAll ? 'block' : 'none';
+  });
+
+  btn.innerText = showAll ? 'Ẩn bản dịch' : 'Hiện bản dịch';
+}
+
+/* ===== TOGGLE DỊCH TỪNG CÂU ===== */
+function toggleVI(el) {
+  const vi = el.querySelector('.vi');
+  vi.style.display = (vi.style.display === 'block') ? 'none' : 'block';
+}
+
+/* ===== SPEECH ===== */
+function speak(text) {
+  const utter = new SpeechSynthesisUtterance(text);
+  utter.lang = 'en-US';
+  utter.rate = 0.9;
+  speechSynthesis.speak(utter);
+}
+
+/* DOUBLE CLICK ĐỂ NGHE */
+document.querySelectorAll('.pair').forEach(pair => {
+  pair.addEventListener('dblclick', () => {
+    const text = pair.querySelector('.en').innerText;
+    speechSynthesis.cancel();
+    speak(text);
+  });
+});
+
+/* ===== AUTO ĐỌC ===== */
+let index = 0;
+let interval;
+
+function autoPlay() {
+  const pairs = document.querySelectorAll('.pair');
+  index = 0;
+
+  speechSynthesis.cancel();
+
+  interval = setInterval(() => {
+    if (index >= pairs.length) {
+      clearInterval(interval);
+      return;
+    }
+
+    const text = pairs[index].querySelector('.en').innerText;
+    speak(text);
+
+    index++;
+  }, 3500);
+}
+
+function stopAuto() {
+  clearInterval(interval);
+  speechSynthesis.cancel();
+}
+</script>
+
+</body>
+</html>
